@@ -1,0 +1,21 @@
+spring.application.name=magalums
+
+# Configurações de Conexão com o Banco de Dados
+spring.datasource.url=jdbc:postgresql://localhost:5432/magalums
+spring.datasource.username=postgres
+spring.datasource.password=${DB_PASSWORD:}
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# Configurações do Hibernate / JPA
+# O 'update' cria ou atualiza as tabelas automaticamente com base nas suas Entidades (ótimo para desenvolvimento)
+spring.jpa.hibernate.ddl-auto=update
+
+# Opcional: Mostra as queries SQL no console (bom para debugar)
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# Configurações de Logging
+logging.level.perondi.magalums=DEBUG
+logging.level.perondi.magalums.scheduler=INFO
+logging.level.perondi.magalums.service=INFO
+
