@@ -289,24 +289,12 @@ logging.level.perondi.magalums.service=INFO
 - **WARN** - Avisos
 - **ERROR** - Erros
 
-## 🤝 Contribuindo
-
-1. Fork o projeto
-2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
-3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
-4. Push para a branch (`git push origin feature/AmazingFeature`)
-5. Abra um Pull Request
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
-
 ## 👨‍💻 Autor
 
-**Diego Perondi**
+**Guilherme Perondi**
 
 - GitHub: [@perondi09](https://github.com/perondi09)
-- LinkedIn: [diego-perondi](https://linkedin.com/in/diego-perondi)
+- LinkedIn: [guilherme-perondi](https://www.linkedin.com/in/guilherme-perondi/)
 
 ## 📮 Inspiração
 
@@ -329,5 +317,5 @@ Este projeto foi desenvolvido como uma solução de gerenciamento de notificaç�
 
 ---
 
-**Desenvolvido com ❤️ por Diego Perondi**
+**Desenvolvido com ❤️ por Guilherme Perondi**
 
